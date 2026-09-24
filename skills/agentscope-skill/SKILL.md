@@ -3,6 +3,9 @@ name: agentscope-skill
 description: Build and debug Python applications using AgentScope 2.x. Consult this skill for AgentScope APIs, agent tools, multi-agent orchestration, and agent service deployment.
 metadata:
   version: "0.2.0"
+  compat:
+    framework: "agentscope>=2.0,<3.0"
+    verified_against: "2.0.8"
 ---
 
 # AgentScope 2.0
